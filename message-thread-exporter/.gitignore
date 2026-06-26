@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Generated sample database (regenerate with create_sample_sms_db.py)
+sample_data/sms.db
+
+# App log
+app.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Export output folders
+Message_Thread_Export_*/
