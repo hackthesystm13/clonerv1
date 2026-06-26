@@ -1,0 +1,17 @@
+# Core UI
+PySide6>=6.5.0
+
+# HTML templating
+jinja2>=3.1.0
+
+# PDF export (try WeasyPrint first — if it fails, Playwright is the fallback)
+# WeasyPrint requires system libraries (see README for platform-specific notes)
+weasyprint>=60.0
+
+# CSV and JSON use the Python standard library (no extra package needed)
+
+# Optional: Playwright as PDF fallback
+# playwright>=1.40.0
+
+# Development / testing
+pytest>=7.0
